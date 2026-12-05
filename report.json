@@ -1,0 +1,136 @@
+{
+ "generatedAt": "2026-12-05T09:06:01+03:00",
+ "products": 155000,
+ "matchedInTwoOrMoreStores": 23276,
+ "stores": [
+  {
+   "store": "tamimi",
+   "sitemapUrls": 22989,
+   "fetched": 3501,
+   "parsed": 3501,
+   "failed": 0,
+   "blocked": 0,
+   "known": 21599,
+   "newFirst": 1390
+  },
+  {
+   "store": "panda",
+   "sitemapUrls": 11168,
+   "fetched": 3377,
+   "parsed": 3377,
+   "failed": 0,
+   "blocked": 0,
+   "known": 11902,
+   "newFirst": 0
+  },
+  {
+   "store": "nahdi",
+   "sitemapUrls": 60280,
+   "fetched": 2903,
+   "parsed": 2902,
+   "failed": 1,
+   "blocked": 0,
+   "known": 81363,
+   "newFirst": 0
+  },
+  {
+   "store": "whites",
+   "sitemapUrls": 16932,
+   "fetched": 540,
+   "parsed": 540,
+   "failed": 0,
+   "blocked": 0,
+   "known": 17073,
+   "newFirst": 0
+  },
+  {
+   "store": "united",
+   "sitemapUrls": 0,
+   "fetched": 0,
+   "parsed": 0,
+   "failed": 0,
+   "blocked": 0,
+   "note": "refused by the site's bot protection"
+  },
+  {
+   "store": "hspharmacy",
+   "sitemapUrls": 430,
+   "fetched": 571,
+   "parsed": 571,
+   "failed": 0,
+   "blocked": 1,
+   "known": 37138,
+   "newFirst": 141
+  },
+  {
+   "store": "faces",
+   "sitemapUrls": 1081,
+   "fetched": 1082,
+   "parsed": 1082,
+   "failed": 0,
+   "blocked": 0,
+   "known": 1188,
+   "newFirst": 1
+  },
+  {
+   "store": "mumzworld",
+   "sitemapUrls": 276182,
+   "fetched": 2215,
+   "parsed": 2189,
+   "failed": 26,
+   "blocked": 0,
+   "known": 189975,
+   "newFirst": 2215
+  },
+  {
+   "store": "extra",
+   "sitemapUrls": 57019,
+   "fetched": 3199,
+   "parsed": 0,
+   "failed": 3199,
+   "blocked": 0,
+   "known": 30705,
+   "newFirst": 3199
+  },
+  {
+   "store": "almanea",
+   "sitemapUrls": 5806,
+   "fetched": 3516,
+   "parsed": 3516,
+   "failed": 0,
+   "blocked": 0,
+   "known": 2903,
+   "newFirst": 2903
+  },
+  {
+   "store": "saco",
+   "sitemapUrls": 40027,
+   "fetched": 2940,
+   "parsed": 2937,
+   "failed": 3,
+   "blocked": 0,
+   "known": 40027,
+   "newFirst": 0
+  },
+  {
+   "store": "ikea",
+   "sitemapUrls": 17509,
+   "fetched": 1977,
+   "parsed": 1967,
+   "failed": 10,
+   "blocked": 0,
+   "known": 17439,
+   "newFirst": 0
+  },
+  {
+   "store": "hungerstation",
+   "sitemapUrls": 81701,
+   "fetched": 4329,
+   "parsed": 4329,
+   "failed": 0,
+   "blocked": 4,
+   "known": 89730,
+   "newFirst": 15
+  }
+ ]
+}
