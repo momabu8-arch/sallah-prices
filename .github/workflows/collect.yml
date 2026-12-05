@@ -1,0 +1,119 @@
+name: Collect prices
+
+# Runs in the PUBLIC repository momabu8-arch/sallah-prices, where GitHub Actions minutes are free, so
+# every store can be read for hours each night. The app code stays in the private repository, which
+# copies this file and the collector code here (its sync-collector.yml); edit them there, not here.
+# Store listings are saved on this repository's `data` branch; the price file the app downloads is
+# catalog.json.gz on `main`.
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: How long to collect for (minutes, all stores at once)
+        default: "300"
+      smoke:
+        description: Only try 3 products per store and print them (no saving)
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 0 * * *" # every day 03:00 Riyadh time
+  # New collector code (copied here by the private repository's sync-collector.yml) starts a run
+  # right away. The price publishes below use the workflow token, which never starts another run.
+  push:
+    branches: [main]
+    paths: ["collector/**", ".github/workflows/collect.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-prices-${{ inputs.smoke && 'smoke' || 'full' }}
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350 # GitHub stops any job at 6 hours
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test matching rules
+        run: python collector/test_matching.py
+
+      - name: Smoke test (3 products per store)
+        if: inputs.smoke
+        run: python collector/collect.py --smoke --minutes 10
+
+      - name: Get previous prices
+        if: ${{ !inputs.smoke }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/data"
+          if git fetch --depth 1 origin data 2>/dev/null; then
+            git --work-tree="$RUNNER_TEMP/data" checkout FETCH_HEAD -- .
+          fi
+          # Big files are kept gzipped on the data branch (GitHub refuses files over 100 MB).
+          find "$RUNNER_TEMP/data" -name '*.json.gz' -exec gunzip -kf {} +
+          ls -la "$RUNNER_TEMP/data"
+
+      # Collects in rounds of 90 minutes and saves + publishes after each one, so a runner that
+      # stops halfway (2026-11-29: "internal error" after 2.5 hours lost the whole night) still
+      # leaves the prices read so far in the app.
+      - name: Collect, saving and publishing after every round
+        if: ${{ !inputs.smoke }}
+        env:
+          TOKEN: ${{ github.token }}
+          TOTAL: ${{ inputs.minutes || '300' }}
+        run: |
+          set -e
+          DATA="$RUNNER_TEMP/data"
+          REPO_URL="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@users.noreply.github.com"
+
+          save_and_publish() {
+            # Store listings -> the data branch (one fresh commit; big files gzipped, GitHub refuses >100 MB).
+            ( cd "$DATA"
+              rm -rf .git
+              find . -name '*.json.gz' -delete
+              : > .gitignore
+              for f in catalog.json $(find state -name '*.json' -size +40M); do
+                gzip -9 -kf "$f" && echo "$f" >> .gitignore
+              done
+              git init -q -b data
+              git add -A && git commit -qm "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push -q -f "$REPO_URL" data )
+            # Price file for the app -> main (code + price file in one fresh commit keeps the repo small).
+            PUB="$RUNNER_TEMP/pub"
+            rm -rf "$PUB" && mkdir -p "$PUB"
+            git -C "$GITHUB_WORKSPACE" archive HEAD | tar -x -C "$PUB"
+            gzip -9 -c "$DATA/catalog.json" > "$PUB/catalog.json.gz"
+            cp "$DATA/report.json" "$PUB/report.json"
+            ( cd "$PUB"
+              git init -q -b main
+              git add -A && git commit -qm "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push -q -f "$REPO_URL" main )
+            echo "Published $(date -u +%H:%MZ): https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/catalog.json.gz" >> "$GITHUB_STEP_SUMMARY"
+          }
+
+          left="$TOTAL"
+          round=1
+          while [ "$left" -gt 0 ]; do
+            m=$(( left < 90 ? left : 90 ))
+            echo "::group::Round $round: $m minutes"
+            python collector/collect.py --state "$DATA/state" --out "$DATA/catalog.json" --minutes "$m"
+            echo "::endgroup::"
+            {
+              echo "## Round $round"
+              echo '```json'
+              python3 -c "import json;r=json.load(open('$DATA/report.json'));print(json.dumps({'products':r['products'],'stores':{s['store']:s.get('fetched') for s in r['stores']}},ensure_ascii=False))"
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+            save_and_publish
+            left=$(( left - m ))
+            round=$(( round + 1 ))
+          done
