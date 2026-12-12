@@ -1,0 +1,53 @@
+name: Offers magazines
+
+# Runs in the PUBLIC repository momabu8-arch/sallah-prices (copied here by the private repository's
+# sync-collector.yml; edit it there). Reads the offers magazines (flyers) the stores publish on their
+# own websites and publishes the list as flyers.json on the `flyers` branch, which the app reads:
+# https://raw.githubusercontent.com/momabu8-arch/sallah-prices/flyers/flyers.json
+# Only links to the stores' own files are saved; nothing is copied. Takes about a minute.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 */6 * * *" # every 6 hours (03:20, 09:20, 15:20, 21:20 Riyadh)
+  push:
+    branches: [main]
+    paths: ["collector/flyers.py", ".github/workflows/flyers.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flyers
+  cancel-in-progress: false
+
+jobs:
+  flyers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read the magazines
+        run: |
+          mkdir -p "$RUNNER_TEMP/old" "$RUNNER_TEMP/pub"
+          if git fetch -q --depth 1 origin flyers 2>/dev/null; then
+            git show FETCH_HEAD:flyers.json > "$RUNNER_TEMP/old/flyers.json" || true
+          fi
+          python collector/flyers.py --previous "$RUNNER_TEMP/old/flyers.json" --out "$RUNNER_TEMP/pub/flyers.json" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/pub"
+          git init -q -b flyers
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -qm "Magazines $(date -u +%Y-%m-%dT%H:%MZ)"
+          # One fresh commit each time keeps the branch tiny.
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" flyers
