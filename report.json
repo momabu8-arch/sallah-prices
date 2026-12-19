@@ -1,0 +1,96 @@
+{
+ "generatedAt": "2026-12-19T08:43:55+03:00",
+ "products": 155000,
+ "matchedInTwoOrMoreStores": 25815,
+ "stores": [
+  {
+   "store": "tamimi",
+   "sitemapUrls": 23216,
+   "fetched": 3475,
+   "parsed": 3475,
+   "failed": 0,
+   "blocked": 0,
+   "known": 21819,
+   "newFirst": 1414
+  },
+  {
+   "store": "panda",
+   "sitemapUrls": 11669,
+   "fetched": 3437,
+   "parsed": 3432,
+   "failed": 5,
+   "blocked": 0,
+   "known": 12863,
+   "newFirst": 0
+  },
+  {
+   "store": "nahdi",
+   "sitemapUrls": 63318,
+   "fetched": 2945,
+   "parsed": 2944,
+   "failed": 1,
+   "blocked": 0,
+   "known": 82273,
+   "newFirst": 1
+  },
+  {
+   "store": "whites",
+   "sitemapUrls": 10799,
+   "fetched": 673,
+   "parsed": 673,
+   "failed": 0,
+   "blocked": 0,
+   "known": 17428,
+   "newFirst": 0
+  },
+  {
+   "store": "united",
+   "sitemapUrls": 0,
+   "fetched": 0,
+   "parsed": 0,
+   "failed": 0,
+   "blocked": 0,
+   "note": "refused by the site's bot protection"
+  },
+  {
+   "store": "hspharmacy",
+   "sitemapUrls": 442,
+   "fetched": 575,
+   "parsed": 571,
+   "failed": 4,
+   "blocked": 0,
+   "known": 44394,
+   "newFirst": 133
+  },
+  {
+   "store": "faces",
+   "sitemapUrls": 1091,
+   "fetched": 1092,
+   "parsed": 1092,
+   "failed": 0,
+   "blocked": 0,
+   "known": 1289,
+   "newFirst": 1
+  },
+  {
+   "store": "mumzworld",
+   "sitemapUrls": 276627,
+   "fetched": 2128,
+   "parsed": 2094,
+   "failed": 34,
+   "blocked": 0,
+   "known": 275473,
+   "newFirst": 33
+  },
+  {
+   "store": "hungerstation",
+   "sitemapUrls": 84342,
+   "fetched": 4855,
+   "parsed": 4855,
+   "failed": 0,
+   "blocked": 0,
+   "known": 98591,
+   "newFirst": 3
+  }
+ ]
+}
