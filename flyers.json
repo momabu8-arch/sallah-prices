@@ -1,0 +1,235 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-26T06:09Z",
+ "flyers": [
+  {
+   "id": "othaim:db86a4ec2c",
+   "store": "othaim",
+   "title": "العروض الأسبوعية",
+   "kind": "pdf",
+   "url": "https://www.othaimmarkets.com/api/pdfOffers/6Ncp2ahLdlCPq7OojcsZFK-750.pdf",
+   "link": "https://www.othaimmarkets.com/ar/offers/weekly-promotions",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "othaim:7010a57179",
+   "store": "othaim",
+   "title": "عروض الأركان",
+   "kind": "pdf",
+   "url": "https://www.othaimmarkets.com/api/pdfOffers/5bcOuG824YoK37XVt3M8vK-732.pdf",
+   "link": "https://www.othaimmarkets.com/ar/offers/corner-promotions",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:b02fd0c661",
+   "store": "danube",
+   "title": "أقوى العروض",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/145/document/original/eb4b3e47848033c2c3db5d3461cce87f.pdf?1797407538",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/145/display_image_ar/original/Best_offers_Tile_AR_%281%29.png?1780823189",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-16",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:92bc024e19",
+   "store": "danube",
+   "title": "المنطقة الغربية عروض الاسبوعين",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/2/document/original/45d1adb92930fb29622718dfe48dfcf7.pdf?1797408997",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/2/display_image_ar/original/Taxon_Western_Region_2_Weeks_Offers_AR.png?1780467798",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-16",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:611fd5fc56",
+   "store": "danube",
+   "title": "المنطقة الوسطى عروض الاسبوعين",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/6/document/original/3688a73cbbbb8c8d50192c1629c9446e.pdf?1797408539",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/6/display_image_ar/original/Taxon_Central_Region_2_Weeks_Offers_AR.png?1780467847",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-16",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:d5a289d937",
+   "store": "danube",
+   "title": "المنطقة الشرقية عروض الاسبوعين",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/4/document/original/f155a4e33a1518a3111bfcf1473000de.pdf?1797408560",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/4/display_image_ar/original/Taxon_Eastern_Region_2_Weeks_Offers_AR.png?1780467854",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-16",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:57c11a3630",
+   "store": "danube",
+   "title": "المنطقة الجنوبية عروض الاسبوعين",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/7/document/original/5df95426e40ca1422261e7de850327bc.pdf?1797408196",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/7/display_image_ar/original/Taxon_Southern_Region_2_Weeks_Offers_AR.png?1780467883",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-16",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:d9e947b34c",
+   "store": "danube",
+   "title": "تبوك عروض الاسبوعين",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/139/document/original/5e1a6a3f5fcd9163300ebf35032a9deb.pdf?1797408186",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/139/display_image_ar/original/Taxon_Tabuk_2_Weeks_Offers_AR.png?1780467922",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-16",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:a31836bd46",
+   "store": "danube",
+   "title": "المنطقة الغربية العروض الاسبوعية",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/163/document/original/3918bce4164d0e9a5b300e45d695aec1.pdf?1798007764",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/163/display_image_ar/original/Taxon_Western_Region_Weekly_Offers_AR.png?1780468023",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:8c188f55ef",
+   "store": "danube",
+   "title": "المنطقة الوسطى العروض الاسبوعية",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/165/document/original/52106f332ddd1b07995134ae348e6c6d.pdf?1798007736",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/165/display_image_ar/original/Taxon_Central_Region_Weekly_Offers_AR.png?1780468047",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:5cdfd3e9d6",
+   "store": "danube",
+   "title": "المنطقة الشرقية العروض الاسبوعية",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/162/document/original/1a98858f457467624a60804978e0e652.pdf?1798007704",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/162/display_image_ar/original/Taxon_Eastern_Region_Weekly_Offers_AR.png?1780468070",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:88a3aa528e",
+   "store": "danube",
+   "title": "المنطقة الجنوبية العروض الاسبوعية",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/164/document/original/69f26378a1d5b34beb86a33cfc7c73aa.pdf?1798007671",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/164/display_image_ar/original/Taxon_Southern_Region_Weekly_Offers_AR.png?1780468109",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "danube:380faf5a35",
+   "store": "danube",
+   "title": "عروض تبوك الاسبوعية",
+   "kind": "pdf",
+   "url": "https://d1c124wpoew66.cloudfront.net//spree/content/brochures/166/document/original/d09c5814551516f5e441568599a0c199.pdf?1798007641",
+   "cover": "https://d1c124wpoew66.cloudfront.net//app/public/spree/content/brochures/166/display_image_ar/original/Taxon_Tabuk_Weekly_Offers_AR.png?1780468126",
+   "link": "https://www.danube.sa/ar",
+   "date": "2026-12-23",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "farm:0c9daf15f5",
+   "store": "farm",
+   "title": "العروض الأسبوعية",
+   "kind": "pdf",
+   "url": "https://www.farm.com.sa/PDF/Offers/Ar/335%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9.pdf",
+   "cover": "https://www.farm.com.sa/Images/Offers/Regions/Ar/5117east.jpeg",
+   "link": "https://www.farm.com.sa/ar/Offers_Regions/2",
+   "region": "الرياض - المنطقة الشرقية -المنطقة الغربية - الجنوبية - عرعر - سكاكا",
+   "date": "2026-12-22",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "farm:fb93c2ca9e",
+   "store": "farm",
+   "title": "العروض الأسبوعية",
+   "kind": "pdf",
+   "url": "https://www.farm.com.sa/PDF/Offers/Ar/1011%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9.pdf",
+   "cover": "https://www.farm.com.sa/Images/Offers/Regions/Ar/4953118western.jpg",
+   "link": "https://www.farm.com.sa/ar/Offers_Regions/2",
+   "region": "ابها - جازان -ابو عريش - نجران",
+   "date": "2026-12-22",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "nahdi:99a1462f73",
+   "store": "nahdi",
+   "title": "مجلة الجمال",
+   "kind": "images",
+   "url": "https://www.nahdionline.com/ar-sa/clp/beauty-flyer",
+   "pages": [
+    "https://dam.nahdionline.com/asset/dad6808d-f491-4947-9c54-9d526859769f/Beauty_01.jpg",
+    "https://dam.nahdionline.com/asset/d5e0a29c-6bca-497e-ad69-60e787707ad6/Beauty_02.jpg",
+    "https://dam.nahdionline.com/asset/c96052dd-3cce-4f46-a8e1-4c062396cf7c/Beauty_03.jpg",
+    "https://dam.nahdionline.com/asset/3e8a50e6-c8ee-4a9c-9dd4-7667cb1f4a41/Beauty_04.jpg"
+   ],
+   "cover": "https://dam.nahdionline.com/asset/9c297a9a-9f53-436b-b8cb-8c2f5a65eb5c/Cards.jpg",
+   "link": "https://www.nahdionline.com/ar-sa/clp/beauty-flyer",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "nahdi:7c1f728885",
+   "store": "nahdi",
+   "title": "مجلة العناية الشخصية",
+   "kind": "images",
+   "url": "https://www.nahdionline.com/ar-sa/clp/pc-flyer",
+   "pages": [
+    "https://dam.nahdionline.com/asset/af328ee9-8bba-4e18-9cfe-d427b38dc8c5/Personal-care_01.jpg",
+    "https://dam.nahdionline.com/asset/bce877ef-71e5-4f48-ab7c-f2a183f5039b/Personal-care_02.jpg",
+    "https://dam.nahdionline.com/asset/d7ea0784-b021-4adc-bb16-440d82852386/Personal-care_03.jpg",
+    "https://dam.nahdionline.com/asset/6e86b83e-5990-4bcc-bbe5-8e697076773e/Personal-care_04.jpg"
+   ],
+   "cover": "https://dam.nahdionline.com/asset/96f35c01-d9f2-4beb-9584-790270c00daa/Cards.jpg",
+   "link": "https://www.nahdionline.com/ar-sa/clp/pc-flyer",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "nahdi:fc9256fa12",
+   "store": "nahdi",
+   "title": "مجلة الصحة",
+   "kind": "images",
+   "url": "https://www.nahdionline.com/ar-sa/clp/wellness-flyer",
+   "pages": [
+    "https://dam.nahdionline.com/asset/1037e6a3-00dd-48ab-ab4d-6197cda6f29c/Wellness_01.jpg",
+    "https://dam.nahdionline.com/asset/5a34e8ad-f020-418c-97fd-f163b0effa15/Wellness_02.jpg",
+    "https://dam.nahdionline.com/asset/155e9f55-8521-4806-85a2-5a3e8929f059/Wellness_03.jpg",
+    "https://dam.nahdionline.com/asset/5304b770-7609-48f6-9113-018918b5e532/Wellness_04.jpg"
+   ],
+   "cover": "https://dam.nahdionline.com/asset/560e947b-5e54-4916-b90a-60561651a728/Cards.jpg",
+   "link": "https://www.nahdionline.com/ar-sa/clp/wellness-flyer",
+   "seen": "2026-12-26T06:09Z"
+  },
+  {
+   "id": "nahdi:81ebb1e3c8",
+   "store": "nahdi",
+   "title": "مجلة العناية بالام و الطفل",
+   "kind": "images",
+   "url": "https://www.nahdionline.com/ar-sa/clp/mom-baby-flyer",
+   "pages": [
+    "https://dam.nahdionline.com/asset/59860473-f6a8-414c-8e71-a17a8cb9f12c/Mom-and-baby_01.jpg",
+    "https://dam.nahdionline.com/asset/5a768256-b354-4311-834d-7bfb3da03dc2/Mom-and-baby_02.jpg",
+    "https://dam.nahdionline.com/asset/3e18e4ac-d2b1-4c59-9bdb-d2dd9ba881a8/Mom-and-baby_03.jpg",
+    "https://dam.nahdionline.com/asset/8401fdd4-e10b-4000-bc36-57b5cf49e3f2/mb_combined_04.jpg"
+   ],
+   "cover": "https://dam.nahdionline.com/asset/d26b0aea-c15a-4548-9f3f-72aff3ecc85c/Cards.jpg",
+   "link": "https://www.nahdionline.com/ar-sa/clp/mom-baby-flyer",
+   "seen": "2026-12-26T06:09Z"
+  }
+ ]
+}
